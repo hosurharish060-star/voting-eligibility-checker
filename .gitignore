@@ -1,0 +1,15 @@
+
+# Java compiled files
+*.class
+
+# IDE folders
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Build folders
+bin/
+out/

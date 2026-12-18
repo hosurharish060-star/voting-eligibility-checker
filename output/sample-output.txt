@@ -1,0 +1,15 @@
+--------- VOTING ELIGIBILITY REPORT ---------
+
+No. Name           Age   Citizen  Status      Reason
+1   Rahul          21    Yes      Eligible    -
+2   Priya          16    Yes      Ineligible  Under 18
+3   Kiran          25    No       Ineligible  Not a citizen
+4   Arun           17    No       Ineligible  Under 18 and not a citizen
+
+------------------ SUMMARY ------------------
+
+Total citizens                   : 4
+Eligible voters                  : 1
+Ineligible voters                : 3
+Ineligible because under 18      : 2
+Ineligible because not a citizen : 2
