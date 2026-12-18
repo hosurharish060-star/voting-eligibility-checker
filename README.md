@@ -1,3 +1,4 @@
+HEAD
 
 # Voting Eligibility Checker
 
@@ -83,3 +84,4 @@ Not a citizen: 2
 This project demonstrates the use of Java arrays,
 loops, logical operators, counters, classes and objects
 to solve a real-world voting eligibility problem.
+
